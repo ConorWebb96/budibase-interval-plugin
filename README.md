@@ -5,6 +5,10 @@
 ## Description
 Set time interval to trigger actions.
 
+## Compatibility
+
+This plugin has been updated for compatibility with Budibase's Svelte 5 component runtime.
+
 * Set time interval in seconds
 * Define a list of actions to run every X seconds
 * Show or hide the component on the frontend
