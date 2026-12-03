@@ -10,11 +10,11 @@
     "icon": "Clock",
     "settings": [
       {
-        "type": "number",
+        "type": "text",
         "key": "interval",
         "label": "Interval (in seconds)",
-        "min": 1,
-        "required": true
+        "defaultValue": "60",
+        "helpText": "Enter a number of seconds or bind this setting to an app-state value."
       },
       {
         "type": "boolean",

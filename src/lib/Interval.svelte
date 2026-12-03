@@ -9,11 +9,28 @@
 
   let intervalID = null;
 
-  if (interval > 0) {
-    intervalID = window.setInterval(() => { dispatch("trigger"); }, interval * 1000);
+  function clearTimer() {
+    if (intervalID) {
+      window.clearInterval(intervalID);
+      intervalID = null;
+    }
   }
+
+  function startTimer(value) {
+    clearTimer();
+
+    const seconds = Number(value);
+    if (Number.isFinite(seconds) && seconds > 0) {
+      intervalID = window.setInterval(() => {
+        dispatch("trigger");
+      }, seconds * 1000);
+    }
+  }
+
+  $: startTimer(interval);
+
   onDestroy(() => {
-    if(intervalID) window.clearInterval(intervalID);
+    clearTimer();
   });
 </script>
 
