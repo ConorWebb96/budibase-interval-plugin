@@ -37,7 +37,6 @@
         "key": "trigger",
         "label": "On interval"
       }
-    ],
-    "info": "Experiencing bugs? Any feedback? visit: https://github.com/MartinPicc/budibase-interval-plugin/issues"
+    ]
   }
 }
